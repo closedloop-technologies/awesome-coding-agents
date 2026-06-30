@@ -44,6 +44,12 @@ A curated list of notable AI coding agents available for the command line or IDE
 - **Specialization:** Executes code, edits files, and automates dev tasks with different autonomy modes
 - **Wrapper:** No – official OpenAI tool
 
+## Hephaestus
+- **CLI:** `hephaestus`
+- **Remote Use:** Local runtime; can package and route workflows used from Claude Code, Codex, and Cursor-style environments
+- **Specialization:** Packaging reusable agent skills, commands, memory, MCP-aware routing, and policy gates for coding-agent workflows
+- **Wrapper:** No – coordination runtime for local agent capabilities
+
 ## Crush
 - **CLI:** `crush`
 - **Remote Use:** Works across OS terminals, including headless servers, using various model APIs
@@ -80,4 +86,3 @@ A curated list of notable AI coding agents available for the command line or IDE
 - [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) — directory of LLM-powered apps and agents
 
 *Sources:* Official documentation, project pages, and credible summaries.
-
