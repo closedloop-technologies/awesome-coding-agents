@@ -74,6 +74,12 @@ A curated list of notable AI coding agents available for the command line or IDE
 - **Specialization:** AI-first editor with code generation, refactoring, and project-wide chat
 - **Wrapper:** No – full application built atop VS Code
 
+## molt
+- **CLI:** `molt`
+- **Remote Use:** Local CLI/TUI and desktop app; OpenAI-compatible or Anthropic APIs
+- **Specialization:** Coding agent that verifies done claims against `.molt/done.yml` on disk and writes receipts for accepts and refusals
+- **Wrapper:** No
+
 ## See Also
 - [sourcegraph/awesome-code-ai](https://github.com/sourcegraph/awesome-code-ai) — community list of AI coding tools
 - [hesreallyhim/awesome-claude-code-agents](https://github.com/hesreallyhim/awesome-claude-code-agents) — Claude Code sub-agent collection
