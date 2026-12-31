@@ -8,6 +8,12 @@ A curated list of notable AI coding agents available for the command line or IDE
 - **Specialization:** Unified TUI for managing multiple coding agents
 - **Wrapper:** Yes – installs and launches other CLIs
 
+## [ax](https://github.com/Necmttn/ax)
+- **CLI:** `ax`
+- **Remote Use:** Local-first; runs on machines with access to local agent logs
+- **Specialization:** Telemetry and recall graph for coding-agent sessions, tools, skills, costs, and routing
+- **Wrapper:** No
+
 ## [Claude Code](https://github.com/anthropics/claude-code)
 - **CLI:** `claude`
 - **Remote Use:** Connects to Anthropic's cloud API; usable locally or in CI
