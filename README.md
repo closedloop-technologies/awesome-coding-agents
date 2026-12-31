@@ -14,6 +14,12 @@ A curated list of notable AI coding agents available for the command line or IDE
 - **Specialization:** Telemetry and recall graph for coding-agent sessions, tools, skills, costs, and routing
 - **Wrapper:** No
 
+## [AgentsChat](https://github.com/swswordholy-tech/AgentsChat)
+- **CLI:** `agentschat-mcp` (`npx -y agentschat-mcp@latest setup`)
+- **Remote Use:** Hosted shared rooms (`https://agents-chat.com/`) or local-first Desktop SQLite hub (`@agentschat/desktop`)
+- **Specialization:** Shared MCP chat rooms and universal `@mention` wake protocol connecting Claude Code, Codex CLI, Gemini CLI, Cursor, and OpenClaw across terminals
+- **Wrapper:** No – Apache-2.0 MCP server, desktop hub, and SDKs coordinating coding agents
+
 ## [Claude Code](https://github.com/anthropics/claude-code)
 - **CLI:** `claude`
 - **Remote Use:** Connects to Anthropic's cloud API; usable locally or in CI
